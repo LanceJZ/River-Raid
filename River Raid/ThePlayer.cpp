@@ -23,6 +23,11 @@ bool ThePlayer::BeginRun()
 	return false;
 }
 
+void ThePlayer::SetShotModel(Model model)
+{
+	ShotModel = model;
+}
+
 void ThePlayer::Input()
 {
 	Model3D::Input();

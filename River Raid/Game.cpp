@@ -18,6 +18,8 @@ bool Game::Initialize() //Initialize
 {
 	Common::Initialize();
 
+	BackgroundColor = { 30, 5, 150, 100 };
+
 	float multiW = 1.0f, multiH = 1.0f;
 	FieldSize = { GetScreenWidth() * multiW, (float)GetScreenHeight() * multiH };
 
@@ -33,10 +35,12 @@ bool Game::Initialize() //Initialize
 
 //..
 // Model Names:
-// Player = PlayerShip, PlayerShot
+// Player = Player, PlayerShot
 //..
 bool Game::Load()
 {
+	Player->SetModel(CM.LoadAndGetModel("Player"));
+	Player->SetShotModel(CM.LoadAndGetModel("PlayerShot"));
 
 	return true;
 }

@@ -14,3 +14,4 @@ extern ParticleManager Particles;
 extern Vector2 FieldSize;
 extern TheScore Score;
 extern TheScore HighScore;
+extern Color BackgroundColor;

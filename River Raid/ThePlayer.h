@@ -22,6 +22,8 @@ public:
 	bool Initialize();
 	bool BeginRun();
 
+	void SetShotModel(Model model);
+
 	void Input();
 	void Update(float deltaTime);
 	void FixedUpdate(float deltaTime);

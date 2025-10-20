@@ -23,6 +23,7 @@ KnightMath M = {};
 ParticleManager Particles = {};
 Camera TheCamera = {};
 Vector2 FieldSize = {};
+Color BackgroundColor = {};
 
 #ifdef _DEBUG
 int main()
@@ -34,6 +35,8 @@ int WinMain()
 
 	int windowHeight = 960; //height
 	int windowWidth = 1280; //width
+
+	BackgroundColor = { 8, 2, 16, 100 };
 
 	InitWindow(windowWidth, windowHeight, "River Raid - Alpha 0.0");
 	InitAudioDevice();
@@ -90,7 +93,7 @@ int WinMain()
 		}
 
 		BeginDrawing();
-		ClearBackground({ 8, 2, 16, 100 });
+		ClearBackground( BackgroundColor );
 		BeginMode3D(TheCamera);
 		EM.Draw3D();
 		game.Draw3D();
